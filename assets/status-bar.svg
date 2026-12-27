@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="120" viewBox="0 0 1000 120">
+  <defs>
+    <linearGradient id="bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff1e2d" />
+      <stop offset="100%" stop-color="#00e5ff" />
+    </linearGradient>
+    <style>
+      .lbl { font: 700 12px 'Fira Code', Consolas, monospace; fill: #8b949e; }
+      .val { font: 800 18px 'Fira Code', Consolas, monospace; fill: #f0f6fc; }
+      .glow { animation: glow 2.4s ease-in-out infinite; }
+      @keyframes glow { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
+    </style>
+  </defs>
+
+  <rect width="1000" height="120" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
+  <rect x="0" y="0" width="1000" height="3" rx="2" fill="url(#bar)" />
+
+  <g transform="translate(36, 44)">
+    <text class="lbl">FOCO PRINCIPAL</text>
+    <text y="32" class="val" fill="#ff4d5a">Dados, BI &amp; IA</text>
+  </g>
+  <line x1="270" y1="24" x2="270" y2="96" stroke="#30363d" stroke-width="1" />
+
+  <g transform="translate(302, 44)">
+    <text class="lbl">STACK ATIVA</text>
+    <text y="32" class="val">Python • SQL • Cloud</text>
+  </g>
+  <line x1="595" y1="24" x2="595" y2="96" stroke="#30363d" stroke-width="1" />
+
+  <g transform="translate(627, 44)">
+    <text class="lbl">PESQUISA &amp; GRADUAÇÃO</text>
+    <text y="32" class="val">IC (CNPq) • PUC Minas</text>
+  </g>
+
+  <circle class="glow" cx="952" cy="60" r="8" fill="#ff1e2d" />
+</svg>
