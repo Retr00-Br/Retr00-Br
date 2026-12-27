@@ -2,7 +2,7 @@
 
 <!-- BANNER ANIMADO -->
 <a href="https://github.com/Retr00-Br">
-  <img src="./assets/banner.gif" width="100%" alt="Pedro Barbosa de Andrade — Banner Animado"/>
+  <img src="./assets/banner.svg" width="100%" alt="Pedro Barbosa de Andrade — Banner Animado"/>
 </a>
 
 <br/>
@@ -26,6 +26,8 @@
 <img src="https://img.shields.io/badge/Idiomas-PT%20%7C%20ES%20Adv%20%7C%20EN%20Int-161b22?style=flat-square"/>
 
 </div>
+
+> **Currículo Lattes:** ID `452369F52B11937D89C24D8E9C84ADD1` — antes de abrir o link, use o ID acima na [Busca Textual do CNPq](https://buscatextual.cnpq.br/buscatextual/busca.do) caso o acesso direto não esteja publicado.
 
 ---
 
@@ -84,9 +86,11 @@
 
 ---
 
-## 📈 Ritmo & Atividade no GitHub
+## 📈 Ritmo & Painel Pessoal
 
 <div align="center">
+  <img src="./assets/status-bar.svg" width="100%" alt="Painel Pessoal"/>
+  <br/><br/>
   <img src="https://streak-stats.demolab.com?user=Retr00-Br&theme=dark&hide_border=true&background=0D1117&ring=FF1E2D&fire=FF1E2D&currStreakLabel=FF1E2D" alt="GitHub Streak"/>
   <br/><br/>
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Retr00-Br&theme=rogue&hide_border=true&bg_color=0d1117&color=ff1e2d&line=ff4d5a&point=ffffff" width="100%" alt="GitHub Activity Graph"/>
@@ -98,9 +102,3 @@
 <a href="https://github.com/Retr00-Br">
   <img src="./assets/footer.gif" width="100%" alt="Footer Animado"/>
 </a>
-
-## 📈 Ritmo no GitHub
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Retr00-Br&theme=dark&hide_border=true&background=0D1117&ring=FF1E2D&fire=FF1E2D&currStreakLabel=FF1E2D" alt="GitHub Streak"/>
-</div>
