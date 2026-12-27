@@ -9,7 +9,7 @@
 
 <!-- MENSAGENS ANIMADAS (TYPING SVG) -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=950&color=FF2A2A&center=true&vCenter=true&width=920&lines=Analista+de+Dados+Jr+%40+Master+Higimed+%7C+BI+%26+Forecasting;Pesquisador+de+Inicia%C3%A7%C3%A3o+Cient%C3%ADfica+(CNPq+%2F+Lattes);Python+%2B+SQL+%2B+Rust+%2B+R+%2B+Julia+%2B+C%2FC%2B%2B+%2B+Java+%2B+JS+%2B+PHP;Cloud+(AWS%2FGCP)%2C+Docker%2C+APIs%2C+Automa%C3%A7%C3%A3o+%26+Arquitetura+de+Dados;M%C3%BAsica+%E2%80%A2+Batman+Beyond+%E2%80%A2+PT+%2F+ES+(Avan%C3%A7ado)+%2F+EN+(Intermedi%C3%A1rio)" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=950&color=FF2A2A&center=true&vCenter=true&width=920&lines=Analista+de+Dados+Jr+%7C+BI+%26+Forecasting;Pesquisador+de+Inicia%C3%A7%C3%A3o+Cient%C3%ADfica+(CNPq+%2F+Lattes);Python+%2B+SQL+%2B+Rust+%2B+R+%2B+Julia+%2B+C%2FC%2B%2B+%2B+Java+%2B+JS+%2B+PHP;Cloud+(AWS%2FGCP)%2C+Docker%2C+APIs%2C+Automa%C3%A7%C3%A3o+%26+Arquitetura+de+Dados;M%C3%BAsica+%E2%80%A2+Batman+Beyond+%E2%80%A2+PT+%2F+ES+(Avan%C3%A7ado)+%2F+EN+(Intermedi%C3%A1rio)" alt="Typing SVG"/>
 </a>
 
 <br/><br/>
